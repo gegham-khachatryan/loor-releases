@@ -1,4 +1,14 @@
 {
   "v": 1,
-  "plugins": []
+  "plugins": [
+    {
+      "id": "demucs",
+      "version": "4.1.0",
+      "build": 1,
+      "platform": "darwin",
+      "arch": "arm64",
+      "size": 311334461,
+      "url": "https://github.com/gegham-khachatryan/loor-releases/releases/download/plugin-demucs-4.1.0-1/voice-removal-4.1.0-1-darwin-arm64.dubplugin"
+    }
+  ]
 }
